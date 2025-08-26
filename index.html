@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/output.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <header class="relative w-full h-screen bg-cover bg-center" style="background-image: url('./src/rextangle.png');">
+        <!-- Overlay -->
+        <div class="absolute "></div>
+
+        <!-- Header -->
+        <header class="relative z-10 max-w-7xl mx-auto flex items-center justify-between px-6 py-5">
+            <a href="#">
+                <img src="./src/header-logo.svg" alt="РумТибет" class="h-10">
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#" class="hover:text-gray-300 text-[#fff]">Главная</a>
+                <a href="#" class="hover:text-gray-300 text-[#fff]">Про гида</a>
+                <a href="#" class="hover:text-gray-300 text-[#fff]">Программа тура</a>
+                <a href="#" class="hover:text-gray-300 text-[#fff]">Стоимость</a>
+                <a href="#" class="hover:text-gray-300 text-[#fff]">Блог</a>
+                <a href="#" class="hover:text-gray-300 text-[#fff]">Контакты</a>
+                <a href="#" class="bg-green-900 text-[#fff] hover:bg-green-800 px-4 py-2 rounded-md">Консультация</a>
+            </nav>
+            <button class="md:hidden flex flex-col gap-1">
+                <span class="w-6 h-0.5 bg-white"></span>
+                <span class="w-6 h-0.5 bg-white"></span>
+                <span class="w-6 h-0.5 bg-white"></span>
+            </button>
+        </header>
+
+        <!-- Content -->
+        <div class="relative z-10 max-w-4xl mx-auto text-center mt-32 px-6">
+            <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-12">
+                НАСЛАДИСЬ ПРОГУЛКОЙ В ГОРАХ<br>С КОМАНДОЙ ЕДИНОМЫШЛЕННИКОВ
+            </h1>
+
+            <!-- Filter Form -->
+            <form class="bg-white/10 backdrop-blur-sm rounded-lg p-4 md:p-6 flex flex-col md:flex-row gap-4 justify-center">
+                <!-- Location -->
+                <div class="flex flex-col text-left">
+                    <label class="text-sm mb-1">Локация для тура</label>
+                    <select class="bg-transparent border border-gray-400 rounded-md px-3 py-2 text-sm text-white">
+                        <option selected>выберите из списка</option>
+                    </select>
+                </div>
+                <!-- Date -->
+                <div class="flex flex-col text-left">
+                    <label class="text-sm mb-1">Дата похода</label>
+                    <input type="text" placeholder="укажите диапазон" class="bg-transparent border border-gray-400 rounded-md px-3 py-2 text-sm text-white placeholder-gray-300">
+                </div>
+                <!-- People -->
+                <div class="flex flex-col text-left">
+                    <label class="text-sm mb-1">Участники</label>
+                    <select class="bg-transparent border border-gray-400 rounded-md px-3 py-2 text-sm text-white">
+                        <option selected>минимум 4 человека</option>
+                    </select>
+                </div>
+                <!-- Submit -->
+                <div class="flex items-end">
+                    <button type="submit" class="bg-white text-gray-900 font-medium px-5 py-3 rounded-md hover:bg-gray-200">
+                        Найти программу
+                    </button>
+                </div>
+            </form>
+        </div>
+    </header>
+
+    <main>
+        <section class="bg-white py-16 mb-[70px] px-[20px]">
+            <div class="container mx-auto px-4">
+                <div class="lg:grid lg:grid-cols-2 lg:gap-12 lg:items-center">
+                    <!-- LEFT: images with overlap -->
+                    <div class="relative mb-10 lg:mb-0">
+                        <!-- back image -->
+                        <img src="./src/section-img1.png" alt="mountain back" class="rounded-2xl shadow-lg w-64 lg:w-72 object-cover transform -translate-x-6 -translate-y-6" />
+
+                        <!-- front image with play overlay -->
+                        <div class="absolute left-0 top-0 lg:left-12 lg:top-12">
+                            <div class="relative rounded-2xl overflow-hidden shadow-2xl w-72 lg:w-80">
+                                <img src="./src/section-img2.png" alt="mountain front" class="w-full h-full object-cover" />
+                                <!-- play button -->
+                                <button aria-label="Play video" class="absolute inset-0 m-auto flex h-14 w-14 items-center justify-center rounded-full bg-white/90 shadow-md hover:scale-105 transform transition">
+                                    <svg class="h-6 w-6 text-gray-800" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT: text content -->
+                    <div>
+                        <p class="text-sm text-amber-500 font-semibold mb-2">о нашем походе</p>
+                        <h2 class="text-2xl md:text-3xl lg:text-4xl font-extrabold text-gray-900 leading-tight mb-4">
+                            Исследуйте все горные массивы мира вместе с нами
+                        </h2>
+                        <p class="text-sm md:text-base text-gray-600 mb-6">
+                            Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни, взял одно из самых странных слов в Lorem Ipsum и занялся его поисками в классической латинской литературе.
+                        </p>
+                        <a href="#tour-program" class="inline-block rounded-md bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-3 text-sm font-medium shadow-sm transition">
+                            Программа тура
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+            <div>
+                <p class="text-yellow-500 uppercase tracking-wide">наше предложение</p>
+                <h2 class="text-3xl font-bold text-gray-800 mt-2">Лучшие программы для тебя</h2>
+                <p class="text-gray-600 mt-4">
+                    Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа.
+                </p>
+
+
+                <div class="mt-6 space-y-5">
+
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-green-100 p-3 rounded-xl">
+                            <img src="./src/IMG1.svg" alt="">
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-800">Опытный гид</h3>
+                            <p class="text-sm text-gray-600">Для современного мира базовый вектор развития предполагает...
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-blue-100 p-3 rounded-xl">
+                            <img src="./src/IMG2.svg" alt="">
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-800">Безопасный поход</h3>
+                            <p class="text-sm text-gray-600">Для современного мира базовый вектор развития предполагает...
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-yellow-100 p-3 rounded-xl">
+                            <img src="./src/IMG3.svg" alt="">
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-800">Лояльные цены</h3>
+                            <p class="text-sm text-gray-600">Для современного мира базовый вектор развития предполагает...
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="mt-8">
+                    <button class="bg-gray-800 text-white px-6 py-3 rounded-lg hover:bg-gray-700 transition">
+                        Стоимость программ
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="grid grid-cols-2 gap-4">
+                <img src="./src/SECTION31.png" alt="Travel 1" class="rounded-2xl object-cover w-full h-full">
+                <img src="./src/SECTION32.png" alt="Travel 2" class="rounded-2xl object-cover w-full h-full">
+                <img src="./src/SECTION33.png" alt="Travel 3" class="rounded-2xl object-cover w-full h-full">
+                <img src="./src/SECTION34.png" alt="Travel 4" class="rounded-2xl object-cover w-full h-full">
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-12">
+            <!-- Title -->
+            <div class="text-center mb-10">
+                <p class="text-yellow-500 uppercase tracking-wide">по версии отдыхающих</p>
+                <h2 class="text-3xl font-bold text-gray-800">Популярные направления</h2>
+            </div>
+
+            <!-- Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Card 1 -->
+                <div class="relative rounded-2xl overflow-hidden shadow-lg">
+                    <img src="./src/section-img21.png" alt="Lake" class="w-full  object-cover">
+                    <!-- rating -->
+                    <div class="absolute top-3 right-3 bg-white px-2 py-1 rounded-full flex items-center text-sm shadow">
+                        <span class="ml-1 text-gray-700">4.9</span>
+                    </div>
+                    <!-- bottom text -->
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4 text-white flex justify-between items-end">
+                        <div>
+                            <h3 class="font-bold text-lg">Озеро возле гор</h3>
+                            <p class="text-sm text-gray-200">романтическое приключение</p>
+                        </div>
+                        <span class="bg-white/30 backdrop-blur-md px-3 py-1 rounded-lg text-white font-semibold">480
+                            $</span>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="relative rounded-2xl overflow-hidden shadow-lg">
+                    <img src="./src/section-img22.png" alt="Mountains night" class="w-full  object-cover">
+                    <!-- rating -->
+                    <div class="absolute top-3 right-3 bg-white px-2 py-1 rounded-full flex items-center text-sm shadow">
+                        <span class="ml-1 text-gray-700">4.5</span>
+                    </div>
+                    <!-- bottom text -->
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4 text-white flex justify-between items-end">
+                        <div>
+                            <h3 class="font-bold text-lg">Ночь в горах</h3>
+                            <p class="text-sm text-gray-200">в компании друзей</p>
+                        </div>
+                        <span class="bg-white/30 backdrop-blur-md px-3 py-1 rounded-lg text-white font-semibold">500
+                            $</span>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="relative rounded-2xl overflow-hidden shadow-lg">
+                    <img src="./src/section-img23.png" alt="Yoga" class="w-full  object-cover">
+                    <!-- rating -->
+                    <div class="absolute top-3 right-3 bg-white px-2 py-1 rounded-full flex items-center text-sm shadow">
+                        <span class="ml-1 text-gray-700">5.0</span>
+                    </div>
+                    <!-- bottom text -->
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4 text-white flex justify-between items-end">
+                        <div>
+                            <h3 class="font-bold text-lg">Йога в горах</h3>
+                            <p class="text-sm text-gray-200">для тех, кто заботится о себе</p>
+                        </div>
+                        <span class="bg-white/30 backdrop-blur-md px-3 py-1 rounded-lg text-white font-semibold">230
+                            $</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Button -->
+            <div class="text-center mt-10">
+                <button class="bg-gray-800 text-white px-6 py-3 rounded-lg hover:bg-gray-700 transition">
+                    Рейтинг направлений
+                </button>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-12">
+            <!-- Title -->
+            <div class="text-center mb-10">
+                <p class="text-green-500 uppercase tracking-wide">делимся впечатлениями</p>
+                <h2 class="text-3xl font-bold text-gray-800">Блог о путешествиях</h2>
+            </div>
+
+            <!-- Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Card 1 -->
+                <div class="flex bg-white rounded-2xl shadow-md overflow-hidden">
+                    <img src="./src/card1.png" alt="Italy" class="w-48 h-48 object-cover">
+                    <div class="p-4 flex flex-col justify-between">
+                        <h3 class="font-bold text-lg text-gray-800">Красивая Италия, какая она в реальности?</h3>
+                        <p class="text-sm text-gray-600 mt-2">Для современного мира базовый вектор развития предполагает...
+                        </p>
+                        <div class="mt-4 flex items-center justify-between text-sm">
+                            <span class="text-yellow-500 font-medium">01/04/2023</span>
+                            <a href="#" class="text-gray-800 font-semibold hover:text-green-600">читать статью</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="flex bg-white rounded-2xl shadow-md overflow-hidden">
+                    <img src="./src/card2.png" alt="Plane" class="w-48 h-48 object-cover">
+                    <div class="p-4 flex flex-col justify-between">
+                        <h3 class="font-bold text-lg text-green-700">Долой сомнения! Весь мир открыт для вас!</h3>
+                        <p class="text-sm text-gray-600 mt-2">Для современного мира базовый вектор развития предполагает...
+                        </p>
+                        <div class="mt-4 flex items-center justify-between text-sm">
+                            <span class="text-yellow-500 font-medium">01/04/2023</span>
+                            <a href="#" class="text-gray-800 font-semibold hover:text-green-600">читать статью</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="flex bg-white rounded-2xl shadow-md overflow-hidden">
+                    <img src="./src/card3.png" alt="Travel alone" class="w-48 h-48 object-cover">
+                    <div class="p-4 flex flex-col justify-between">
+                        <h3 class="font-bold text-lg text-gray-800">Как подготовиться к путешествию в одиночку?</h3>
+                        <p class="text-sm text-gray-600 mt-2">Для современного мира базовый вектор развития предполагает...
+                        </p>
+                        <div class="mt-4 flex items-center justify-between text-sm">
+                            <span class="text-yellow-500 font-medium">01/04/2023</span>
+                            <a href="#" class="text-gray-800 font-semibold hover:text-green-600">читать статью</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="flex bg-white rounded-2xl shadow-md overflow-hidden">
+                    <img src="./src/card4.png" alt="India" class="w-48 h-48 object-cover">
+                    <div class="p-4 flex flex-col justify-between">
+                        <h3 class="font-bold text-lg text-gray-800">Индия ... летим?</h3>
+                        <p class="text-sm text-gray-600 mt-2">Для современного мира базовый вектор развития предполагает...
+                        </p>
+                        <div class="mt-4 flex items-center justify-between text-sm">
+                            <span class="text-yellow-500 font-medium">01/04/2023</span>
+                            <a href="#" class="text-gray-800 font-semibold hover:text-green-600">читать статью</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Button -->
+            <div class="text-center mt-10">
+                <button class="bg-gray-800 text-white px-6 py-3 rounded-lg hover:bg-gray-700 transition">
+                    Другие материалы
+                </button>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-[#174A46] text-white">
+        <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+            <!-- Company -->
+            <div>
+                <h3 class="text-lg font-semibold mb-4">Компания «РумТибет»</h3>
+                <p class="text-sm leading-relaxed mb-4">
+                    Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney.
+                </p>
+                <p class="mb-2">
+                    <a href="mailto:info@domain.com" class="hover:underline">info@domain.com</a>
+                </p>
+                <p class="mb-4">
+                    <a href="tel:+71234567890" class="hover:underline">+7 (123) 456-78-90</a>
+                </p>
+                <div class="flex gap-4 text-xl">
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-vk"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#"><i class="fa-brands fa-skype"></i></a>
+                </div>
+            </div>
+
+            <!-- Services -->
+            <div>
+                <h3 class="text-lg font-semibold mb-4">Наши услуги</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:underline">Прогулки в горы летом</a></li>
+                    <li><a href="#" class="hover:underline">Зимние походы в горы</a></li>
+                    <li><a href="#" class="hover:underline text-yellow-400">Посещение храмов в горах</a></li>
+                    <li><a href="#" class="hover:underline">Экстремальные виды туризма</a></li>
+                    <li><a href="#" class="hover:underline">Походы в джунглях Амазонии
+                            <span class="ml-2 text-xs bg-white text-[#174A46] px-2 py-0.5 rounded">new</span>
+                        </a></li>
+                    <li><a href="#" class="hover:underline">Поездка в Африку</a></li>
+                </ul>
+            </div>
+
+            <!-- Important for travel -->
+            <div>
+                <h3 class="text-lg font-semibold mb-4">Важно для путешествий</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:underline">Как собрать в долгий поход?</a></li>
+                    <li><a href="#" class="hover:underline">Жизненно важные предметы для похода</a></li>
+                    <li><a href="#" class="hover:underline">Медицинская страховка, гарантии безопасности</a></li>
+                    <li><a href="#" class="hover:underline">Если вы врач - загляните сюда</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="bg-[#0F2F2C] text-gray-300 text-sm">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center px-6 py-4">
+                <p>ИП Константинопольский К.К., 2023</p>
+                <a href="#" class="hover:underline">Политика обработки персональных данных</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+
+</html>
